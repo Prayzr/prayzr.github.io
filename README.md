@@ -1,2 +1,1 @@
-# prayzr.github.io
-PRAYZR (PrayzrMuzic) official artist site
+Official site of PRAYZR (PrayzrMuzic): https://prayzr.github.io
